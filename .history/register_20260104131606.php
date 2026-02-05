@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registertion form</title>
+</head>
+<body>
+    <h2>Registration form</h2>
+    <form method="post">
+        <label>Username:</label><br>
+        <input type="text" name="user" required><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email1" required><br>
+
+        <label>Phone number:</label><br>
+        <input type="tel" name="phno" required><br>
+
+        <label>city:</label><br>
+        <input type="text" name="city1" required><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male" required>Male
+        <input type="radio" name="gender" value="female" required>female
+        <input type="radio" name="gender" value="other" required>Male
+        <input type="submit" name="submit" value="Submit">
+    </form>
+</body>
+</html>

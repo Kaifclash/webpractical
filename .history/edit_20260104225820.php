@@ -1,0 +1,27 @@
+<?php
+require("conn.php");
+$id=$_GET["id"];
+
+$sql="SELECT * FROM userdetail WHERE id='$id'";
+$show=mysqli_query($conn,$sql);
+$row=mysqli_fetch_assoc($show);
+
+
+
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post">
+        username:<br>
+        <input type="text" name="username" value="<?php echo $row['username'];?>">
+
+
+    </form>
+</body>
+</html>

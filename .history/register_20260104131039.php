@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registertion form</title>
+</head>
+<body>
+    <h2>Registration form</h2>
+    <form method="post">
+        <label>Username:</label><br>
+        <input type="text" name="user" required><br>
+        <label>Email:</label><br>
+    </form>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>session</title>
+</head>
+<body>
+    <h2>Session example</h2>
+    <form method="post">
+        <input type="text" name="username" >
+    </form>
+    
+</body>
+</html>

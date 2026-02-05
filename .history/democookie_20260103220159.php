@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cookie example</title>
+</head>
+<body>
+    <h2>Cookie example</h2>
+
+    <form method="post">
+        <input type="button" name="create" value="Create">
+        <input type="button" name="delete" value="Delete">
+        <input type=""
+    </form>
+    
+</body>
+</html>

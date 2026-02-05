@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>view</title>
+</head>
+<body>
+    
+</body>
+</html>
+<?php
+require("conn.php");
+echo "<table border=1>";
+echo "<tr>
+    <th>ID</th>
+    <th>USername</th>
+    <th>email</th>
+    <th>phone</th>
+    <th>city</th>
+    </tr>";
+echo "</table>";
+?>

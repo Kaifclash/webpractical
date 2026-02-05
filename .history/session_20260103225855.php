@@ -1,0 +1,32 @@
+<?php
+session_start();
+    if(isset($_pOST["login"])){
+        $username=$_POST["username"];
+        $_SESSION['User']=$username;
+
+    }
+
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>session</title>
+</head>
+<body>
+    <h2>Session example</h2>
+    <form method="post">
+       username: <input type="text" name="username" >
+       password: <input type="text" name="password">
+       <input type="submit" name="login" value="login">
+       <input type="submit" name="logout" value="logout">
+    </form>
+    <?php 
+    session_start();
+    if(isset($_SESSION['user'])){
+        echo "".
+     ?>
+    
+</body>
+</html>
